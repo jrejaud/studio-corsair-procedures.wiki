@@ -18,6 +18,11 @@ If you already have a Slack team for your project, then simply [invite](https://
 I'll use Slack for when I need to communicate with you and text is a better format than audio (In that case, let's use [Hangouts](https://hangouts.google.com/)). You should also invite all members of your team to it to simplify communication between everyone, it's going to help you a lot more than just communication between you and I. If you want to provide specific [feedback](https://github.com/jrejaud/studio-corsair-procedures/wiki/Feedback-Procedure) about the project, then I don't use Slack for that, see the [feedback procedure](https://github.com/jrejaud/studio-corsair-procedures/wiki/Feedback-Procedure) doc for more details.
 
 ### Code Commits
-Whenever I commit new code for your project, you'll get a message in Slack automatically. 
+Whenever I commit new code for the project, you'll get a message in Slack automatically. 
 
 ![Bit Bucket code commits in Slack](https://github.com/jrejaud/studio-corsair-procedures/blob/master/bitbucket.png?raw=true)
+
+### File Uploads
+Whenever anyone [adds a file](https://github.com/jrejaud/studio-corsair-procedures/wiki/Sharing-Files) to the projects' Google Drive folder, you'll get a message in Slack automatically.
+
+![Google Drive Uploads in Slack](https://github.com/jrejaud/studio-corsair-procedures/blob/master/g_drive.png?raw=true)
