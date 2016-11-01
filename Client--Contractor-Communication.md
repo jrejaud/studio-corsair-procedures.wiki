@@ -4,7 +4,7 @@ Like a growing numbers of Engineers, I use [Slack](https://slack.com/) more than
 
 [![Slack Video](https://img.youtube.com/vi/5iJmFcMEuMg/0.jpg)](https://www.youtube.com/watch?v=5iJmFcMEuMg)
 
-Watch their cute propaganda.
+[Watch their cute propaganda video](https://www.youtube.com/watch?v=5iJmFcMEuMg).
 
 Slack is a free professional program for teams. Everyone I've introduced to it loves it (and you will as well).
 
