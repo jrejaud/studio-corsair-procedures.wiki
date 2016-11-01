@@ -3,6 +3,7 @@
 Like a growing numbers of Engineers, I use [Slack](https://slack.com/) more than email for professional electronic communication. If you haven't heard of Slack yet, prepare to have your mind blown.
 
 [![Slack Video](https://img.youtube.com/vi/5iJmFcMEuMg/0.jpg)](https://www.youtube.com/watch?v=5iJmFcMEuMg)
+
 Watch their cute propaganda.
 
 Slack is a free professional program for teams. Everyone I've introduced to it loves it (and you will as well).
