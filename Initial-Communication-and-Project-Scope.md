@@ -9,7 +9,7 @@ Once I have a solid idea of what software you need to solve your business need, 
 
 ![](http://myinstructionaldesigns.com/sites/myinstructionaldesigns.com/files/commentstreamfinal.png)
 
-Read over the Project Proposal and provide [comments](https://support.google.com/docs/answer/65129?co=GENIE.Platform%3DDesktop&hl=en).
+Read over the Project Proposal and provide [comments](https://support.google.com/docs/answer/65129?co=GENIE.Platform%3DDesktop&hl=en) on any questions you have. I'll reply to them or schedule a [Hangouts](hangouts.google.com) to discuss concerns you or I might have about the project.
 
 ## Project Proposal Signature
 Once both the Contractor and the Client are satisfied with the Project Proposal, I (the Contractor) will send you a copy to sign.
