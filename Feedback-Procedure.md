@@ -14,14 +14,18 @@ If you don't have a Trello team for your project, no worries. I'll invite you to
 ## If you already have a Trello team for your project
 If you already have a Trello team for your project, then simply [invite](http://help.trello.com/article/715-inviting-people-to-an-organization) me to it and give me the permission to create my own board.
 
-## Trello feedback board
+## Managing Feedback
+
+I'll keep you heavily engaged in the testing and feedback process. I test the software I write, but I can't find all the bugs or anticipate every use case (If any Engineer tells you they can, they are lying). If I'm writing a mobile app, I'll alert you when I release a new version of the app for you to review it/ test it/ try to break it.
 
 ### Adding your feedback
 ![](https://github.com/jrejaud/studio-corsair-procedures/blob/master/trello.png?raw=true)
-On the Trello feedback board for your team, add your feedback as a card to the **Feedback List**. Please add each individual item as it's own card
+On the Trello feedback board for your team, add your feedback as a card to the **Feedback List**. 
+Please add each individual item as it's own card.
+Also, your other team members can add comments 
 
 ### Replying to feedback
-When I have a break, I'll reply to your feedback cards. I might ask for further clarification, [ask you to upload a photo](http://help.trello.com/article/769-adding-attachments-to-cards), ect.
+When I have a break, I'll reply to your feedback cards. I might ask for further clarification, [ask you to upload a photo](http://help.trello.com/article/769-adding-attachments-to-cards), implement the changes directly, ect. Once I've replied to a feedback card, I'll move it to the **Replied Feedback List** or the **Resolved Feedback List**.
 
 ### Resolving feedback
-
+Once I've resolved a feedback card, I'll add it to the **Resolved Feedback List**.
