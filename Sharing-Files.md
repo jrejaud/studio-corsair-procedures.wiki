@@ -6,4 +6,4 @@ Sometimes during the project, I'll need to share some files with you or you'll n
 
 [Watch their fancy propaganda video](https://www.youtube.com/watch?v=wKJ9KzGQq0w).
 
-Once the project starts, I'll create a shared Google Drive Folder and invite you and your team to it. When we need to share a file with the team, just upload it to the
+Once the project starts, I'll create a shared Google Drive Folder and invite you and your team to it. When we need to share a file with the team, just upload it to an appropriately named sub-folder and let me know on [Slack](https://github.com/jrejaud/studio-corsair-procedures/wiki/Client-Consultant-Communication). :)
