@@ -4,5 +4,5 @@ It is a living document of my working procedures that maximize productivity (and
 
 
 * [Client/ Consultant Communication](https://github.com/jrejaud/studio-corsair-procedures/wiki/Client-Consultant-Communication)
-* [Feedback Procedure](https://github.com/jrejaud/studio-corsair-procedures/wiki/Client-Contractor-Communication)* 
+* [Feedback Procedure](https://github.com/jrejaud/studio-corsair-procedures/wiki/Client-Contractor-Communication)
 * [Milestones Procedure] () coming soon
