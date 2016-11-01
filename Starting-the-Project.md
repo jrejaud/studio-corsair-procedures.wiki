@@ -8,6 +8,7 @@
 Once I have a solid idea of what software you need to solve your business need, I'll write up a Project Proposal document on [Google Docs](https://docs.google.com/document/u/0/). This document covers cost, scope of work, timeline, responsibilities of the Client and Contractor, a bunch of legal stuff, ect.
 
 ![](http://myinstructionaldesigns.com/sites/myinstructionaldesigns.com/files/commentstreamfinal.png)
+
 Read over the Project Proposal and provide [comments](https://support.google.com/docs/answer/65129?co=GENIE.Platform%3DDesktop&hl=en).
 
 ## Project Proposal Signature
