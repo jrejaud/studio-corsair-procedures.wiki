@@ -12,7 +12,7 @@ Read over the Project Proposal and provide [comments](https://support.google.com
 Once both the Contractor and the Client are satisfied with the Project Proposal, I (the Contractor) will send you a copy to sign.
 
 ## Down Payment
-Once both parties have signed the project proposal contract:
+Once both parties have signed the project proposal contract, we're ready to start working together. I hope you're excited.
 
 ![It's go time](https://s-media-cache-ak0.pinimg.com/736x/69/99/85/6999858f01819ff8b9e80c04d22de8a6.jpg)
 
