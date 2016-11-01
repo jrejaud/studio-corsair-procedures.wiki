@@ -15,7 +15,9 @@ If you don't have Slack, then [create a new team](https://slack.com/create#email
 If you already have a Slack team for your project, then simply [invite](https://get.slack.help/hc/en-us/articles/201330256-Invite-new-members-to-your-Slack-team) me to it and give my account the permissions to add [apps](https://studiocorsair.slack.com/apps) to your Slack team. 
 
 ## How to use Slack
-I'll use Slack for when I need to communicate with you and text is a better format than audio (In that case, let's use [Hangouts](https://hangouts.google.com/). You should also invite all members of your team to it to simplify communication between everyone, it's going to help you a lot more than just communication between you and I. For feedback during the project, I use Trello instead of Slack, I'll write a quick guide on that soon.
+I'll use Slack for when I need to communicate with you and text is a better format than audio (In that case, let's use [Hangouts](https://hangouts.google.com/)). You should also invite all members of your team to it to simplify communication between everyone, it's going to help you a lot more than just communication between you and I. For [feedback]() during the project, I use Trello instead of Slack, see the [guide]() on that.
 
 ### Code Commits
-One of Slack's best features is the ability to add 3rd party apps to it. For example, whenever I commit new code for your project, you'll get a message in Slack automatically.
+Whenever I commit new code for your project, you'll get a message in Slack automatically. 
+
+![Bit Bucket code commits in Slack](https://github.com/jrejaud/studio-corsair-procedures/blob/master/bitbucket.png?raw=true)
