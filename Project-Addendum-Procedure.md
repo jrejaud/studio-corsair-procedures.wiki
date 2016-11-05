@@ -4,7 +4,7 @@ It's possible that after we start working on a project, you'll decide that there
 
 That's no worries, Software Development is an ongoing and evolving process. You create a successful software product by fulfilling user's wants and needs, and it's natural that you make changes to your product over time.
 
-If you want to add additional items to the scope of a project, let me know and I'll create a *Project Proposal Addendum*. I might ask you to submit a simple document or diagram to help me understand what changes you are envisioning. I might also advise you to wait on these changes until later in the life cycle of your product (Some features make sense when you have 5k users, not 5).
+If you want to add additional items to the scope of a project, let me know and I'll create a **Project Proposal Addendum**. I might ask you to submit a simple document or diagram to help me understand what changes you are envisioning. I might also advise you to wait on these changes until later in the life cycle of your product (Some features make sense when you have 5k users, not 5).
 
 The Project Proposal Addendum includes:
 - The scope of work involved
