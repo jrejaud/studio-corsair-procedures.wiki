@@ -8,5 +8,6 @@ This is a living document of my working procedures that maximize productivity (a
 ### Once we start working on a project together
 * [Client/ Consultant Communication](https://github.com/jrejaud/studio-corsair-procedures/wiki/Client-Consultant-Communication)
 * [Sharing Files](https://github.com/jrejaud/studio-corsair-procedures/wiki/Sharing-Files)
-* [Feedback Procedure](https://github.com/jrejaud/studio-corsair-procedures/wiki/Feedback-Procedure)
+* [Providing your Feedback](https://github.com/jrejaud/studio-corsair-procedures/wiki/Feedback-Procedure)
+* [Project Proposal Addendums](https://github.com/jrejaud/studio-corsair-procedures/wiki/Project-Addendum-Procedure)
 * [Milestones and Project Completion] (https://github.com/jrejaud/studio-corsair-procedures/wiki/Milestones-and-Project-Completion)
