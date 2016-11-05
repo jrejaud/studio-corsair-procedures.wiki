@@ -22,7 +22,9 @@ I'll keep you heavily engaged in the testing and feedback process. I test the so
 ![](https://github.com/jrejaud/studio-corsair-procedures/blob/master/trello.png?raw=true)
 On the Trello feedback board for your team, add your feedback as a card to the **Feedback List**. 
 Please add each individual item as it's own card.
-Also, your other team members can add comments 
+Also, your other team members can add comments to the cards.
+If you want me to look at one piece of feedback before another, then please put in at the top of the list.
+
 
 ### Replying to feedback
 When I have a break, I'll reply to your feedback cards. I might ask for further clarification, [ask you to upload a photo](http://help.trello.com/article/769-adding-attachments-to-cards), implement the changes directly, ect. Once I've replied to a feedback card, I'll move it to the **Replied Feedback List** or the **Resolved Feedback List**.
