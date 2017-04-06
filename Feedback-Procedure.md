@@ -1,4 +1,4 @@
-#Feedback via Trello
+# Feedback via Trello
 
 During our time working together, you'll undoubtedly have feedback on the project as it's being completed. I use [Trello](trello.com) to manage Client feedback during the project (I also use it for a million other things, but that's not really relevant to this, hehe).
 
