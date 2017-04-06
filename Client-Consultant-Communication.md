@@ -1,4 +1,4 @@
-#Asynchronous Communication via Slack
+# Asynchronous Communication via Slack
 
 Like a growing numbers of Engineers, I use [Slack](https://slack.com/) more than email for professional electronic communication. If you haven't heard of Slack yet, prepare to have your mind blown.
 
